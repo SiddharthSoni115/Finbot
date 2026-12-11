@@ -385,3 +385,7 @@ Licensed under the [MIT License](LICENSE).
 - **Exact-ID Structured Lookup**: Route `FINEMP\d+` queries directly to `hr_data.csv` via `app/analytics.py` so tabular IDs never depend on neural rerankers.
 - **Dedicated Guardrail Classifier**: Integrate Llama Guard or DeBERTa injection classifiers alongside retrieval-time filtering.
 - **Document-Level ABAC**: Extend chunk metadata with owner, clearance tier, and expiration attributes.
+
+## Authors
+- **Kanishka Chahar** ([@kanishkachahar](https://github.com/kanishkachahar))
+- **Siddharth Soni** ([@SiddharthSoni115](https://github.com/SiddharthSoni115))
