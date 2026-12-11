@@ -142,8 +142,6 @@ Each capture shows one cited answer and one refused out-of-role question; `07_c_
 
 ## Evaluation Results & Per-Mode Calibration
 
-> **Version references:** The version names (`v1`, `v2-fixes`, `v3`), tags (`v1-heldout-frozen`, `v2-fixes-frozen`, `v2-heldout-frozen`, `v3-heldout-frozen`) and commit hashes cited in this README and in `eval/` and `docs/` come from the project's development history. That history is not included in this repository, which starts from a snapshot of the final code; the results files in `eval/` are the record of each round.
-
 ### Per-Mode Retrieval & Cross-Role Probe Thresholds (`app/rag.py`)
 
 When `MIN_SIMILARITY_SCORE` is unset (default in `.env.example`), FinBot applies mode-specific gates on the best retrieved score, calibrated on the development suites (`eval/cases.yaml` + `eval/dev_cases.yaml`), rather than a single cutoff across incompatible score scales:
