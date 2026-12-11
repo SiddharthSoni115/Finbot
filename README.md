@@ -1,6 +1,6 @@
 # FinBot — Enterprise RBAC-Secured Agentic RAG & Analytics Platform
 
-![CI](https://github.com/kanishkachahar/finbot/actions/workflows/ci.yml/badge.svg?branch=main)
+![CI](https://github.com/SiddharthSoni115/Finbot/actions/workflows/ci.yml/badge.svg?branch=main)
 
 FinBot is a security-hardened enterprise Retrieval-Augmented Generation (RAG), structured analytics, and deterministic financial intelligence assistant for **FinSolve Technologies**. Employees ask natural-language questions—from policy lookups and document uploads (with PDF/OCR support) to CSV aggregations, safe AST arithmetic, and Row-Level Security (RLS) KPI queries—and receive answers grounded in documents and data **their verified JWT role is permitted to access**, with access enforced before any content reaches the LLM.
 
@@ -264,7 +264,7 @@ With only `14` answerable cases per set, each case moves answerable correctness 
 ## Local Setup & Run
 
 ```bash
-git clone https://github.com/kanishkachahar/Finbot.git
+git clone https://github.com/SiddharthSoni115/Finbot.git
 cd Finbot
 python3 -m venv .venv        # Python >= 3.11 (verified on 3.12)
 source .venv/bin/activate
